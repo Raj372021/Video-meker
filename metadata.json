@@ -1,0 +1,8 @@
+{
+  "name": "OmniCine AI Video Generator",
+  "description": "Production-ready AI Video Generator powered by Replicate API and google/veo-3.1-fast with native AI audio, customizable aspect ratios, resolutions, and instant MP4 downloads.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
